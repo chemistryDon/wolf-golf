@@ -10,7 +10,6 @@ To use on iPhone:
 3. Tap Share > Add to Home Screen > Add.
 4. Launch Wolf Golf from the new home-screen icon.
 
-Scores and player names are stored locally in that iPhone browser. There is no account or server-side score storage. Export a CSV from Leaderboard to keep a copy.
 
 Scoring rules implemented from the supplied spreadsheet:
 - Partnered Wolf team win: Wolf and partner +2 each; opponents -2 each.
